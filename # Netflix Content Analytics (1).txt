@@ -1,0 +1,24 @@
+# Netflix Content Analytics
+
+## Project Overview
+This project analyzes Netflix movies and TV shows data using Python.
+
+## Tools Used
+- Python
+- Pandas
+- Matplotlib
+- Seaborn
+- Jupyter Notebook
+
+## Analysis Performed
+- Data Cleaning
+- Movies vs TV Shows Analysis
+- Top Countries Analysis
+- Content Growth Over Years
+- Genre Analysis
+
+## Dataset
+File: netflix_titles.csv
+
+## Conclusion
+Netflix has experienced significant content growth over the years. Movies are more common than TV Shows, and a few countries contribute most of the content.
